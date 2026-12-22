@@ -1,4 +1,4 @@
-# CT-GenAI Study Plan
+# ISTQB CT-GenAI Study Plan
 
 A study plan for the **ISTQB® Certified Tester – Testing with Generative AI (CT-GenAI)** exam, based on Syllabus v1.1 (27/04/2026).
 
