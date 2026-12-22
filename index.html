@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CT-GenAI Study Plan · ISTQB Testing with Generative AI</title>
+<meta name="description" content="Study plan for the ISTQB Certified Tester Testing with Generative AI (CT-GenAI) v1.1 syllabus: 3, 7 or 14-day schedules, learning objectives and must-know lists.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="eyebrow">ISTQB · Specialist Level</div>
+    <h1>Testing with Generative AI<br>Study Plan</h1>
+    <p class="lead">A day-by-day plan for the CT-GenAI v1.1 syllabus (27/04/2026), with the learning objectives and the lists worth memorizing. Pick the schedule that fits your time.</p>
+    <div class="stats" id="stats"></div>
+    <div class="note"><b>Before you start:</b> the CTFL (Foundation Level) certificate is required before taking this exam. The exam format (number of questions, time, pass mark) is not in the syllabus: see the <i>Exam Structures and Rules V1.0</i> document for CT-GenAI, or your Member Board.</div>
+  </header>
+
+  <section id="weights">
+    <h2>Where the effort goes</h2>
+    <p class="sub">Teaching time per chapter in the syllabus (minutes). Chapter 2 is almost half of it, and it holds five of the six K3 (apply) objectives. Click a segment to jump to the chapter.</p>
+    <div class="bar" id="bar"></div>
+    <div class="bar-legend" id="barLegend"></div>
+  </section>
+
+  <section id="plan">
+    <h2>Your schedule</h2>
+    <p class="sub">Tick tasks as you finish them. Progress is saved in this browser only.</p>
+    <div class="picker" id="picker" role="group" aria-label="Choose a schedule"></div>
+    <div class="planmeta">
+      <div class="prog"><div class="track"><div class="fill" id="fill"></div></div><small id="progText"></small></div>
+      <button class="ghost" id="reset" type="button">Reset progress</button>
+    </div>
+    <p class="sub" id="planNote" style="margin:0 0 12px"></p>
+    <div class="days" id="days"></div>
+  </section>
+
+  <section id="syllabus">
+    <h2>Syllabus map</h2>
+    <p class="sub">Learning objectives (LO) with their cognitive level, then the lists the syllabus gives you. Open a chapter while you study it.</p>
+    <div class="legend-k"><span><span class="k k1">K1</span> remember</span><span><span class="k k2">K2</span> understand</span><span><span class="k k3">K3</span> apply</span></div>
+    <div id="chapters"></div>
+  </section>
+
+  <p class="disclaimer">Unofficial study aid based on the ISTQB® CT-GenAI Syllabus v1.1. ISTQB® is a registered trademark of the International Software Testing Qualifications Board. Not affiliated with or endorsed by ISTQB®. Always check the official syllabus.</p>
+</div>
+<footer class="site-foot">&copy; 2026 Eugen Rof | QA Toolset</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
